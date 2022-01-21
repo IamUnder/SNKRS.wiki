@@ -1,7 +1,7 @@
 # Estudio de otras necesidades.
 ## Aplicaciones similares.
 
-Obviamente en primer lugar hay que hablar de que al funcionar bajo un esquema "twitter style" podemos usar esa misma plataforma, sin embargo nos encontrariamos en un arena mucho mas general y no tan expeficia y sin el resto de opciones que brindaremos a nuestros usuarios.
+Obviamente en primer lugar hay que hablar de que al funcionar bajo un esquema "twitter style" podemos usar esa misma plataforma, sin embargo nos encontrariamos en un arena mucho mas general y no tan expecifica y sin el resto de opciones que brindaremos a nuestros usuarios.
 
 Luego centrandonos en los dos grupos de usuarios que usaran nuestra aplicacion nos encontramos con que desde el punto de vista de los runners, se encuentras subforos en grandes foros como Forocoches, taringa y demas, donde esos post raramente son actualizados regularmente para solventar las dudas en cuanto al calzado que puedan tener nuestros usuarios.
 
