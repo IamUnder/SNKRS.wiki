@@ -22,24 +22,37 @@ Todas estas caracteristicas se veras resaltadas al encontrase dentro de la misma
 
 # Estudio del usuario.
 
-Para la realicaicon del estudio de usuario vamos a apoyarnos en una segmentacion por objetivos, ciclo de vida de uso, comportamientos y actitudes de los usuarios
-
-## Desambiguacion de usuarios
+Para la realicaicon del estudio de usuario vamos a apoyarnos en en los perfiles de usuarios y las historias de estos.
 
 
-## Segmentacion por objetivos
-## Segmentacion por ciclo de vida de uso
-## Segmentacion por comportamientos y actitudes
 ## Perfiles de usuarios
+
+![perfil de usuario runner](https://i.ibb.co/Nj9sRVv/runner.png)
+
+
+![perfil de usuario sneakerhead](https://i.ibb.co/341y3Gp/sneakerhead.png)
+
+
 ## Historia de usuarios
 
+Como usuario runner:
+* Quiero poder ver las opiniones de otros usuarios para encontrar el modelos adecuado para mi.
+* Quiero poder trackear los precios del modelo que me interesa para encontrarlo al mejor precio posible.
+
+Como usuarios snearkead:
+* Quiero poder comentar los nuevos lanzamientos
+* Quiero poder tener listada mi coleccion para compartirla con otros usuarios.
+* Quiero poder tener una seccion de compra/venta sencilla y direccta de usuario a usuario
+
 # Mapa de historias de usuario.
+
+![Mapa historias de usuario](https://i.ibb.co/BzkMVYg/mapa-Usuario.png)
 
 
 # Necesiades tecnicas y calidad.
 ## Hardware
 
-El desarrollo de la aplicacion y la documentacion de esta se ha realizado usando un Macbook pro 16' de 2019
+Para la ejecucion de la aplicacion en produccion seria necesario un hosting para cada parte de la aplicacion(front, back y base de datos). El cual puede ejecutarse en cualquier servidor compatible con Docker ya que es como se proporcionara el proyecto cuando este en su version final.
 
 ## Software y tecnologias utilizadas
 
@@ -63,11 +76,4 @@ Para el desarollo del proyecto se han utilizado los servidores que tanto back co
 
 Para la hora de la programacion todo se ha realizado desde Visual Studio Code. Los graficos usados tanto en web como en la documentacion han sido realizados en Adobe Photoshop, y para el testeo de la aplicacion se ha usado el navegador web Opera GX.
 
-# Ciclo de vida de la aplicación.
-## Metodologia
-## Fases del ciclo de vida
-
-
-# Tabla de hitos
-
-# Presupuesto
+# Metodologia de desarrollo
