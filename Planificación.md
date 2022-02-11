@@ -77,3 +77,8 @@ Para el desarollo del proyecto se han utilizado los servidores que tanto back co
 Para la hora de la programacion todo se ha realizado desde Visual Studio Code. Los graficos usados tanto en web como en la documentacion han sido realizados en Adobe Photoshop, y para el testeo de la aplicacion se ha usado el navegador web Opera GX.
 
 # Metodologia de desarrollo
+
+Para la metodologia de desarollo se ha obtado por una metodologia **"Waterfall"** o **cascada**, en la cual las etapas se han organizado de arriba a abajo, de tal manera que la aplicacion se ha dividido en sus principales funciones y se han ido desarrollando una a una.
+Al terminar cada etapa se ha realizado una comprobacion del proyecto para ver si esa funcion ha sido terminada antes de empreder la siguiente. De tal manera que se obteniene un producto final antes de proceder a la correccion de errores o de la introduccion de nuevas funcionalidades que no estaban dispuestas inicialmente.
+Las etapas en las que se ha divido el proyecto son las siguientes:
+![Etapas de metodologia](https://i.ibb.co/phZV5dr/imagen-2022-02-11-143055.png)
