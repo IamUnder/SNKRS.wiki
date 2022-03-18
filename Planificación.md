@@ -70,7 +70,7 @@ Para la base de datos se ha obtado por una base de datos no relacional, tambien 
 
 Para el desarollo del proyecto se han utilizado los servidores que tanto back como front, traen prestablecidos, para la base de datos se ha hosteado una maquina docker en propio equipo.
 
-(Se plantea que cuando el proyecto este terminado se haga un despliegue desde el codigo en github)
+Finalmente el despliegue no ha sigo posible ya que como se explica no ha sido posible en las plataformas gratuitas, y la ejecucion del scraping daba problemas en una raspberry pi 2
 
 **Entorno de desarrollo**
 
