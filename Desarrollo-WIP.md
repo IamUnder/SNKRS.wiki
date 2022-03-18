@@ -65,6 +65,62 @@ Para la estructura de la aplicacion se ha obtado por una peleta de colores calid
 
 # Estructura base de datos
 
-# Pantallas (Se completara cuando este terminado el desarrollo)
+![estructura base de datos](https://i.ibb.co/jV8wM6J/imagen-2022-03-18-043206.png)
+
+# Pantallas 
+
+## Login / Registro
+
+Las paginas de login y registro siguien la misma estructura tal como se indico en los wireframes
+
+![Pagina de login](https://i.ibb.co/2yfPkzD/login.png)
+![Pagina de registro](https://i.ibb.co/WBcXGdX/regsitro.png)
+
+## Foro
+
+Se encuentra como pagina principal de nuestra aplicación, es otra de las paguinas que han mantenido la estructura mas similar al diseño inicial:
+
+![Pagina de foro (inicio)](https://i.ibb.co/MN3NzNs/inicio.png)
+
+
+## Perfil personal
+
+En el perfil personal cuenta se han obviado los 3 modos de visualizacion al no incorporarse las funciones como se detalla en el siguiente punto:
+
+![Perfil - compra/venta](https://i.ibb.co/S6bP2hZ/perfil.png)
+
+
+## Ofertas (Compra/venta)
+
+Finalmente al no incorporarse la funcion de compraventa se ha obtado por atribuir su vista a la seccion de ofertas donde los usuarios pueden votar en relacion al precio de la oferta:
+
+![Ofertas](https://i.ibb.co/PcWRy5L/ofertas.png)
+
+
+## Lanzamientos
+
+Vista que se cambio un poco para facilitar la lectura de los datos
+
+![Lanzamientos](https://i.ibb.co/T4y97NX/lanzamientos.png)
+
+## Pagina de post 
+
+Pagina pagina la cual muestra el "hilo" entero del post seleccionado con sus respuestas y su padre
+
+![post](https://i.ibb.co/NYq41RV/post.png)
 
 # Problemas encontrados
+
+Los problemas encontrados se pueden desarrollar en las siguientes categorias:
+
+## Problemas de planteamiento
+
+La aplicacion se planteo con una necesidades que en el proyecto final, siendo sinceros no se han visto satisfechas de modo total, ya que por la mala gestion de tiempo y proyectos personales ha sido imposible incluir funciones como la de la seccion de anuncios ya que esta, sin el chat no se veia de mucha utilidad.
+
+## Problemas de despliegue
+
+Al utilizar scraping web hace que el despliegue de este en plataformas gratuitas como heroku, AW3.... sea imposible de completar correctamente, ya que en estas maquinas no es posible que el navegador headless de puppeteer carge correctamente el javascript de las paginas, ademas de que con las pocas opciones que permitian ejecutarlo hacian que en determindas paginas el navegador fuera detectado como un bot y no dejara acceder al contenido
+
+## Problema del desarrollo unitario
+
+Al ser una sola persona desarrollando la aplicacion esto conlleva muchos cambios de plateamiento al no tener previamente una fase de analisis y discursion que suele ocurrir cuando se trata de un equipo donde las ideas se ponen en comun para plantear unos cimientos mas basicos. Ademas de cometerse errores que al ser de uno mismo no se suelen ver hasta que es demasiado tarde, en este caso podriamos resaltar el error de que la vista de los post, codigo que se repite muchisimo en toda nuestra aplicacion podria y deberia de haberse sacado a un componente externo para asi facilitar su reutilizacion.
